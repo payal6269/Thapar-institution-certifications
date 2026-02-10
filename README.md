@@ -5,6 +5,7 @@ This repository highlights my professional certifications, hackathon participati
 ---
 
 ## 🎓 Certifications
+##thapar hackathon_page-0001.jpg
 
 ### 🏆 Israel–Indian Hackathon 2025
 **Organized by:** Center of Excellence in Data Science & AI (CoE DSAI)  
@@ -33,6 +34,7 @@ This repository serves as a record of my learning journey, certifications, and p
 - Certificates (PDF/images)
 - Project links
 - Hackathon submissions
+
 
 ---
 
