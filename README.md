@@ -37,6 +37,4 @@ This repository serves as a record of my learning journey, certifications, and p
 
 ---
 
-## 📬 Contact
-Feel free to connect with me for collaboration or opportunities.
 
